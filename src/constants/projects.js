@@ -63,7 +63,7 @@ export const projects = [
     id: 6,
     title: 'Disease Prediction from Medical Data',
     description:
-      'Machine learning project for predicting heart disease from clinical data,using the UCI Heart Disease dataset.. It compares three classifiers and applies threshold optimization to prioritize reducing false negatives.',
+      'Machine learning project for predicting heart disease from clinical data using the UCI Heart Disease dataset. It compares three classifiers and applies threshold optimization to prioritize reducing false negatives.',
     images: [
       'disease_prediction_model_comparison.png',
       'disease_prediction_threshold_analysis.png',
@@ -78,7 +78,7 @@ export const projects = [
     id: 7,
     title: 'Handwritten Character Recognition',
     description:
-      'A machine learning project for recognizing handwritten digits from the MNIST dataset using Logistic Regression and Convolutional Neural Networks (CNNs).This project compares a traditional machine learning baseline with CNN architectures and evaluates accuracy, training behavior, classification errors, and inference speed.',
+      'A machine learning project for recognizing handwritten digits from the MNIST dataset using Logistic Regression and Convolutional Neural Networks (CNNs). This project compares a traditional machine learning baseline with CNN architectures and evaluates accuracy, training behavior, classification errors, and inference speed.',
     images: ['handwriting_loss_curve.png', 'handwriting_accuracy_curve.png'],
     technologies: ['Python'],
     github: 'https://github.com/code-withrafi/handwritten-character-recognition',
@@ -97,6 +97,7 @@ export const projects = [
     live: '',
     featured: true,
   },
+
   {
     id: 9,
     title: 'Airline Management System',
@@ -122,6 +123,34 @@ export const projects = [
       'ReportLab',
     ],
     github: 'https://github.com/code-withrafi/airline-management-system',
+    live: '',
+    featured: true,
+  },
+
+  {
+    id: 10,
+    title: 'PhishGuard AI',
+    description:
+      'An intelligent machine learning-based phishing URL detection and security analysis platform. It combines Random Forest and XGBoost models trained on 26 lexical and structural URL features to classify URLs as legitimate, suspicious, or phishing. Features include explainable risk scoring, SSRF-hardened domain intelligence, persistent scan history, analytics dashboard, and CSV export.',
+    images: [
+      'phishguard1.png',
+      'phishguard2.png',
+      'phishguard3.png',
+      'phishguard4.png',
+      'phishguard5.png',
+    ],
+    technologies: [
+      'Python',
+      'React',
+      'TypeScript',
+      'FastAPI',
+      'scikit-learn',
+      'XGBoost',
+      'Tailwind CSS',
+      'SQLAlchemy',
+      'SQLite',
+    ],
+    github: 'https://github.com/Rakib-codee/PhishGuard-AI',
     live: '',
     featured: true,
   },

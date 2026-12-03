@@ -197,6 +197,7 @@ Technologies used:
 - Vite
 
 ## And Many More
+
 ---
 
 # Getting Started

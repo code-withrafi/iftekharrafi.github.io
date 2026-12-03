@@ -42,6 +42,7 @@ const imageImports = {
   'handwriting_loss_curve.png': () => import('@/assets/images/projects/handwriting_loss_curve.png'),
   'handwriting_accuracy_curve.png': () =>
     import('@/assets/images/projects/handwriting_accuracy_curve.png'),
+
   'category_pass_rates.png': () => import('@/assets/images/projects/category_pass_rates.png'),
 
   'landing.png': () => import('@/assets/images/projects/landing.png'),
@@ -51,6 +52,13 @@ const imageImports = {
   '5mockpayment.png': () => import('@/assets/images/projects/5mockpayment.png'),
   '6confirmation.png': () => import('@/assets/images/projects/6confirmation.png'),
   '7bookingdetails.png': () => import('@/assets/images/projects/7bookingdetails.png'),
+
+  // PhishGuard AI screenshots
+  'phishguard1.png': () => import('@/assets/images/projects/phishguard1.png'),
+  'phishguard2.png': () => import('@/assets/images/projects/phishguard2.png'),
+  'phishguard3.png': () => import('@/assets/images/projects/phishguard3.png'),
+  'phishguard4.png': () => import('@/assets/images/projects/phishguard4.png'),
+  'phishguard5.png': () => import('@/assets/images/projects/phishguard5.png'),
 };
 
 const techColors = [
@@ -262,7 +270,10 @@ const TechBadge = ({ tech, index }) => (
 // Featured project card
 function FeaturedCard({ project, index }) {
   const ref = useRef(null);
-  const isInView = useInView(ref, { once: true, margin: '-100px' });
+  const isInView = useInView(ref, {
+    once: true,
+    margin: '-100px',
+  });
 
   const projectImageNames = useMemo(() => getProjectImages(project), [project]);
 
@@ -271,7 +282,11 @@ function FeaturedCard({ project, index }) {
       ref={ref}
       initial={{ opacity: 0, y: 40 }}
       animate={isInView ? { opacity: 1, y: 0 } : {}}
-      transition={{ delay: index * 0.15, duration: 0.6, ease: [0.25, 0.1, 0.25, 1] }}
+      transition={{
+        delay: index * 0.15,
+        duration: 0.6,
+        ease: [0.25, 0.1, 0.25, 1],
+      }}
       className="group relative col-span-full"
     >
       <div className="relative grid items-center gap-8 rounded-3xl border border-white/5 bg-white/[0.02] p-6 backdrop-blur-sm transition-all duration-300 group-hover:border-[#45A9A9]/20 sm:p-8 lg:grid-cols-2 lg:gap-12 lg:p-10">
@@ -283,7 +298,10 @@ function FeaturedCard({ project, index }) {
           <motion.div
             initial={{ opacity: 0, x: -20 }}
             animate={isInView ? { opacity: 1, x: 0 } : {}}
-            transition={{ delay: index * 0.15 + 0.2, duration: 0.4 }}
+            transition={{
+              delay: index * 0.15 + 0.2,
+              duration: 0.4,
+            }}
             className="flex items-center gap-2"
           >
             <FiStar className="h-4 w-4 text-[#FFD700]" />
@@ -340,7 +358,10 @@ function FeaturedCard({ project, index }) {
 // Standard project card
 function ProjectCard({ project, index }) {
   const ref = useRef(null);
-  const isInView = useInView(ref, { once: true, margin: '-100px' });
+  const isInView = useInView(ref, {
+    once: true,
+    margin: '-100px',
+  });
 
   const projectImageNames = useMemo(() => getProjectImages(project), [project]);
 
@@ -349,7 +370,11 @@ function ProjectCard({ project, index }) {
       ref={ref}
       initial={{ opacity: 0, y: 30 }}
       animate={isInView ? { opacity: 1, y: 0 } : {}}
-      transition={{ delay: index * 0.1, duration: 0.4, ease: [0.25, 0.1, 0.25, 1] }}
+      transition={{
+        delay: index * 0.1,
+        duration: 0.4,
+        ease: [0.25, 0.1, 0.25, 1],
+      }}
       className="group relative"
     >
       <div className="relative h-full rounded-3xl border border-white/5 bg-white/[0.02] p-6 backdrop-blur-sm transition-all duration-300 group-hover:-translate-y-1 group-hover:border-[#45A9A9]/20 sm:p-8">
@@ -442,6 +467,7 @@ const FilterTabs = ({ categories, activeFilter, onFilterChange }) => (
   </div>
 );
 
+// Main Projects Section
 export default function Projects() {
   const [activeFilter, setActiveFilter] = useState('All');
 
@@ -462,6 +488,7 @@ export default function Projects() {
   }, [activeFilter]);
 
   const featuredProject = filteredProjects[0];
+
   const remainingProjects = useMemo(() => filteredProjects.slice(1), [filteredProjects]);
 
   return (
