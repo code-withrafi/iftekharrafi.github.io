@@ -154,4 +154,34 @@ export const projects = [
     live: '',
     featured: true,
   },
+
+  {
+    id: 11,
+    title: 'CarePoint — Clinic Appointment System',
+    description:
+      'A modern, full-stack, role-based clinic appointment management platform designed to simplify healthcare scheduling and clinic operations. It enables patients to discover doctors, explore medical specialties, book and manage appointments, and access personalized dashboards. Administrators can manage doctors, patients, appointments, schedules, and availability through a centralized dashboard. It also integrates Health-Bot, an AI-powered clinic assistant using Python, FastAPI, and machine learning for intent classification, doctor discovery, and appointment-related assistance.',
+    images: [
+      'carepoint1.png',
+      'carepoint2.png',
+      'carepoint3.png',
+      'carepoint4.png',
+      'carepoint5.png',
+    ],
+    technologies: [
+      'React',
+      'TypeScript',
+      'Vite',
+      'Tailwind CSS',
+      'Supabase',
+      'PostgreSQL',
+      'Python',
+      'FastAPI',
+      'Machine Learning',
+      'React Router',
+      'Zod',
+    ],
+    github: 'https://github.com/code-withrafi/clinic-appointment-system',
+    live: '',
+    featured: true,
+  },
 ];
