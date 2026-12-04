@@ -13,38 +13,47 @@ import SectionTitle from '@/components/common/SectionTitle';
 
 // Lazy image imports: Vite resolves these paths at build time.
 const imageImports = {
+  // SkyCast
   'skycast.png': () => import('@/assets/images/projects/skycast.png'),
   'skycast2.png': () => import('@/assets/images/projects/skycast2.png'),
   'skycast3.png': () => import('@/assets/images/projects/skycast3.png'),
   'skycast4.png': () => import('@/assets/images/projects/skycast4.png'),
 
+  // Medha AI
   'medha-ai.png': () => import('@/assets/images/projects/medha-ai.png'),
   'medha-ai2.png': () => import('@/assets/images/projects/medha-ai2.png'),
 
+  // Portfolio
   'portfolio.png': () => import('@/assets/images/projects/portfolio.png'),
   'portfolio2.png': () => import('@/assets/images/projects/portfolio2.png'),
   'portfolio3.png': () => import('@/assets/images/projects/portfolio3.png'),
 
+  // EmotionVision
   'emotionvision.png': () => import('@/assets/images/projects/emotionvision.png'),
   'emotionvision2.png': () => import('@/assets/images/projects/emotionvision2.png'),
   'emotionvision3.png': () => import('@/assets/images/projects/emotionvision3.png'),
 
+  // ANPR
   'anpr.png': () => import('@/assets/images/projects/anpr.png'),
   'anpr2.png': () => import('@/assets/images/projects/anpr2.png'),
   'anpr3.png': () => import('@/assets/images/projects/anpr3.png'),
   'anpr4.png': () => import('@/assets/images/projects/anpr4.png'),
 
+  // Disease Prediction
   'disease_prediction_model_comparison.png': () =>
     import('@/assets/images/projects/disease_prediction_model_comparison.png'),
   'disease_prediction_threshold_analysis.png': () =>
     import('@/assets/images/projects/disease_prediction_threshold_analysis.png'),
 
+  // Handwriting Recognition
   'handwriting_loss_curve.png': () => import('@/assets/images/projects/handwriting_loss_curve.png'),
   'handwriting_accuracy_curve.png': () =>
     import('@/assets/images/projects/handwriting_accuracy_curve.png'),
 
+  // Language Model Evaluation
   'category_pass_rates.png': () => import('@/assets/images/projects/category_pass_rates.png'),
 
+  // Airline Management System
   'landing.png': () => import('@/assets/images/projects/landing.png'),
   'Flightresult.png': () => import('@/assets/images/projects/Flightresult.png'),
   '3flightdetails.png': () => import('@/assets/images/projects/3flightdetails.png'),
@@ -59,6 +68,13 @@ const imageImports = {
   'phishguard3.png': () => import('@/assets/images/projects/phishguard3.png'),
   'phishguard4.png': () => import('@/assets/images/projects/phishguard4.png'),
   'phishguard5.png': () => import('@/assets/images/projects/phishguard5.png'),
+
+  // CarePoint — Clinic Appointment System screenshots
+  'carepoint1.png': () => import('@/assets/images/projects/carepoint/carepoint1.png'),
+  'carepoint2.png': () => import('@/assets/images/projects/carepoint/carepoint2.png'),
+  'carepoint3.png': () => import('@/assets/images/projects/carepoint/carepoint3.png'),
+  'carepoint4.png': () => import('@/assets/images/projects/carepoint/carepoint4.png'),
+  'carepoint5.png': () => import('@/assets/images/projects/carepoint/carepoint5.png'),
 };
 
 const techColors = [
